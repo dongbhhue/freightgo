@@ -1,0 +1,23 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Java
+target/
+*.log
+
+# .NET
+bin/
+obj/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.env
